@@ -1,0 +1,25 @@
+# Anchor
+.anchor/
+target/
+**/*.rs.bk
+
+# Environment
+.env
+.env.local
+.DS_Store
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Build
+dist/
+build/
+
+# Node
+node_modules/
+yarn.lock
+package-lock.json

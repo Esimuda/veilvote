@@ -1,0 +1,27 @@
+[package]
+name = "veil_vote"
+type = "program"
+version = "0.1.0"
+
+[features]
+seeds = false
+init-if-needed = false
+
+[programs.localnet]
+veil_vote = "11111111111111111111111111111111"
+
+[programs.devnet]
+veil_vote = "11111111111111111111111111111111"
+
+[programs.mainnet]
+veil_vote = "11111111111111111111111111111111"
+
+[registry]
+url = "https://api.github.com/repos/coral-xyz/solana-program-registry/contents/programs.json"
+
+[provider]
+cluster = "Localnet"
+wallet = "~/.config/solana/id.json"
+
+[scripts]
+test = "yarn run ts-mocha --timeout 1000000 tests/**/*.test.ts"

@@ -1,0 +1,5 @@
+[build]
+rustflags = ["--cap-lints", "warn"]
+
+[net]
+git-fetch-with-cli = true
